@@ -1,0 +1,6 @@
+{
+  "name": "Nara Beauty Studio",
+  "description": "Sitio web oficial de Nara Beauty Studio, centro de estética y belleza.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
